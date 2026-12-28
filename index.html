@@ -1,0 +1,13 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>頒布帳</title><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#1f3a5f"><style>
+:root{--bg:#f3f6f8;--card:#fff;--ink:#17212b;--sub:#5d6b78;--line:#cfd8e0;--ac:#1f3a5f;--on:#fff;--bad:#b3261e;color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#121920;--card:#1b252f;--ink:#e8eef3;--sub:#9fb0bf;--line:#344452;--ac:#9cc3ee;--on:#10202f;--bad:#ff8a80}}
+*{box-sizing:border-box}body{margin:0 auto;max-width:600px;padding:12px 12px 90px;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+h1{font-size:20px}h2{font-size:16px;margin:20px 0 6px}
+button,input,select,.btn{font:inherit;min-height:48px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:8px 12px}
+button,.btn{cursor:pointer}.main{background:var(--ac);color:var(--on);border-color:var(--ac);font-weight:700;width:100%;margin:6px 0}
+.row{display:flex;gap:8px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}.row>.g{flex:1;min-width:0;overflow-wrap:anywhere}
+.row input{width:96px;text-align:right;font-size:20px}input.blank{border:2px dashed var(--sub)}
+.list{display:block;width:100%;text-align:left;margin:6px 0}small{color:var(--sub);display:block}.big{font-size:28px;font-weight:700;font-variant-numeric:tabular-nums}.bad{color:var(--bad)}
+img{width:42px;height:42px;object-fit:cover;border-radius:4px}.wide{width:100%;margin:4px 0}
+#st{position:fixed;left:0;right:0;bottom:0;text-align:center;background:var(--card);font-size:12px;padding:4px}
+</style></head><body><div id="app">読み込み中</div><div id="st"></div><script src="app.js"></script></body></html>
